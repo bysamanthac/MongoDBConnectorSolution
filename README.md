@@ -1,0 +1,2 @@
+# MongoDBConnectorSolution
+Docker in tests.
